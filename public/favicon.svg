@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#1c1917"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#d97706" stroke-opacity="0.22" stroke-width="4"/>
+  <!-- Soft halo -->
+  <circle cx="256" cy="216" r="108" fill="#f59e0b" fill-opacity="0.10"/>
+  <circle cx="256" cy="216" r="68" fill="#f59e0b" fill-opacity="0.14"/>
+  <!-- Flame -->
+  <path d="M256 122 C256 122 308 176 308 220 C308 250 285 274 256 274 C227 274 204 250 204 220 C204 176 256 122 256 122 Z" fill="#f59e0b"/>
+  <path d="M256 172 C256 172 282 200 282 224 C282 239 270 251 256 251 C242 251 230 239 230 224 C230 200 256 172 256 172 Z" fill="#fef3c7"/>
+  <!-- Wick -->
+  <rect x="252" y="272" width="8" height="18" rx="4" fill="#d6d3d1"/>
+  <!-- Minimalist candle body -->
+  <rect x="220" y="290" width="72" height="96" rx="18" fill="#fafaf9"/>
+  <rect x="220" y="290" width="72" height="16" rx="8" fill="#e7e5e4"/>
+</svg>
